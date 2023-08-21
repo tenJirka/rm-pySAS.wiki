@@ -7,14 +7,14 @@ Object representing some scene that will be displayed.
 ## Parameters
 
 ### Optional
-- noClear: true/false viz [[NoClear | NoClear ]]
-- timeOut: timeout in secs viz [[TimeOut | TimeOut ]]
+- noClear: true/false viz NoClear object
+- timeOut: timeout in secs viz [TimeOut object
 - simplePath: when Simple is not installed in `/opt/bin/simple`, another way could be specified here
 - encoding: encoding of output
 
 ### Methods:
 #### .add()
-- takes object from [[List of objects that can be added to Scene | List of objects that can be added to Scene]] or list of these objects and add it to the scene
+- takes object from "List of objects that can be added to Scene" or list of these objects and add it to the scene
 
 #### .display()
 - display object from scene and waits for input, if timeOut is not specified.
