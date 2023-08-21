@@ -164,7 +164,7 @@ Specifies timeout that SAS will wait until it exits. Its only way to exit withou
 - timeout: timeout in secs
 
 ## NoClear
-When used, SAS will not clear the display between render.
+When used, SAS will not clear the display before render.
 
 ### Parameters:
 - None
